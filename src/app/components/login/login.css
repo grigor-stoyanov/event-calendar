@@ -1,0 +1,98 @@
+.login {
+    transform: translate(0,50%);
+}
+
+.page-title {
+    font-size: 1.5rem;
+    color: var(--background);
+    font-weight: 700;
+    margin-bottom: var(--size-xxl);
+    text-align: center;
+}
+
+.form.auth-form {
+    display: flex;
+    flex-direction: column;
+    width: 30vh;
+    margin: 0 30%;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-form .input-item {
+    border-radius: 6px;
+    height: var(--size-xl);
+    margin-bottom: var(--size-s);
+    border: 1px solid var(--background);
+    width: 80%;
+    padding-right: 30px;
+}
+
+.auth-form .input-item:focus {
+    outline: 1px solid var(--accent)
+}
+.password-icon {
+    position: relative;
+    left: 40%;
+    top: -30px;
+    cursor: pointer;
+}
+.auth-form .label-item {
+    color: var(--primary);
+    font-weight: 500;
+    width: 100%;
+    margin-bottom: var(--size-s);
+}
+
+.password-icon {
+    display: inline;
+}
+
+.auth-form .input-item.auth-dropdown {
+    background-color: var(--surface);
+    color: var(--background);
+    border: 1px solid var(--background);
+    border-radius: 6px;
+    padding: 0 var(--size-m);
+    cursor: pointer;
+    width: 40%;
+    margin-right: 30%;
+}
+
+.auth-dropdown:focus {
+    outline: 1px solid var(--accent);
+}
+
+.auth-dropdown option {
+    background-color: var(--surface);
+    color: var(--background);
+}
+
+.btn.auth-btn {
+    margin-top: var(--size-xxl);
+    cursor: pointer;
+    color: var(--surface);
+    background: var(--primary);
+    padding: var(--size-m);
+    width: 100%;
+    border-radius: 5px;
+}
+
+.btn.auth-btn:active {
+    background-color: var(--background)
+}
+
+.info-txt {
+    padding: 0 var(--size-xxl);
+    width: 100%;
+    margin-top: var(--size-xxl);
+    text-align: center;
+}
+
+@media (max-width:768px) {
+    
+    .login {
+        width: 100vw;
+        height: 60vh;
+    }
+}

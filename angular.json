@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "signal_demo": {
+    "event_calendar": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "signal_demo:build:production"
+              "buildTarget": "event_calendar:build:production"
             },
             "development": {
-              "buildTarget": "signal_demo:build:development"
+              "buildTarget": "event_calendar:build:development"
             }
           },
           "defaultConfiguration": "development"
