@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1",
+    "title": "Summer Music Festival",
+    "startDate": "2026-07-12T14:00:00.000Z",
+    "longDescription": "A three-day outdoor music festival featuring local and international artists across multiple stages.",
+    "teaserImg": "https://picsum.photos/seed/event1/600/400",
+    "price": 49.99,
+    "interested": 1240,
+    "going": 834,
+    "category": "Music"
+  },
+  {
+    "id": "2",
+    "title": "Tech Conference 2026",
+    "startDate": "2026-08-05T09:00:00.000Z",
+    "longDescription": "Annual gathering of software engineers and tech leaders discussing the latest trends in AI, cloud, and web development.",
+    "teaserImg": "https://picsum.photos/seed/event2/600/400",
+    "price": 199,
+    "interested": 560,
+    "going": 320,
+    "category": "Technology"
+  },
+  {
+    "id": "3",
+    "title": "Community Yoga in the Park",
+    "startDate": "2026-07-06T08:00:00.000Z",
+    "longDescription": "Free morning yoga session open to all levels, held in Central Park every Sunday.",
+    "teaserImg": "https://picsum.photos/seed/event3/600/400",
+    "price": null,
+    "interested": 210,
+    "going": 98,
+    "category": "Wellness"
+  },
+  {
+    "id": "4",
+    "title": "Street Food Market",
+    "startDate": "2026-07-19T11:00:00.000Z",
+    "longDescription": "Over 50 vendors serving cuisines from around the world. Live cooking demonstrations throughout the day.",
+    "teaserImg": "https://picsum.photos/seed/event4/600/400",
+    "price": null,
+    "interested": 870,
+    "going": 654,
+    "category": "Food"
+  },
+  {
+    "id": "5",
+    "title": "Modern Art Exhibition",
+    "startDate": "2026-09-01T10:00:00.000Z",
+    "longDescription": "A curated exhibition showcasing contemporary works from emerging artists across Europe and North America.",
+    "teaserImg": "https://picsum.photos/seed/event5/600/400",
+    "price": 15,
+    "interested": 430,
+    "going": 211,
+    "category": "Art"
+  },
+  {
+    "id": "6",
+    "title": "Half Marathon City Run",
+    "startDate": "2026-10-11T07:30:00.000Z",
+    "longDescription": "21km run through the city centre. All finishers receive a medal. Registration includes a post-race breakfast.",
+    "teaserImg": "https://picsum.photos/seed/event6/600/400",
+    "price": 35,
+    "interested": 980,
+    "going": 750,
+    "category": "Sport"
+  },
+  {
+    "id": "7",
+    "title": "Angular Workshop: Signals Deep Dive",
+    "startDate": "2026-07-25T09:00:00.000Z",
+    "longDescription": "Hands-on full-day workshop covering Angular signals, resource API, and reactive patterns in Angular 22.",
+    "teaserImg": "https://picsum.photos/seed/event7/600/400",
+    "price": 89,
+    "interested": 340,
+    "going": 120,
+    "category": "Technology"
+  },
+  {
+    "id": "8",
+    "title": "Jazz Night at the Blue Room",
+    "startDate": "2026-07-18T20:00:00.000Z",
+    "longDescription": "An intimate evening of live jazz with a three-piece band. Dinner and drinks available.",
+    "teaserImg": "https://picsum.photos/seed/event8/600/400",
+    "price": 25,
+    "interested": 190,
+    "going": 88,
+    "category": "Music"
+  },
+  {
+    "id": "9",
+    "title": "Startup Pitch Competition",
+    "startDate": "2026-08-20T13:00:00.000Z",
+    "longDescription": "Ten early-stage startups pitch to a panel of investors. Open to the public. Networking reception after.",
+    "teaserImg": "https://picsum.photos/seed/event9/600/400",
+    "price": null,
+    "interested": 620,
+    "going": 390,
+    "category": "Business"
+  },
+  {
+    "id": "10",
+    "title": "Photography Masterclass",
+    "startDate": "2026-09-14T10:00:00.000Z",
+    "longDescription": "Learn composition, lighting, and post-processing techniques from a professional photographer. Bring your own camera.",
+    "teaserImg": "https://picsum.photos/seed/event10/600/400",
+    "price": 60,
+    "interested": 275,
+    "going": 140,
+    "category": "Education"
+  }
+]
