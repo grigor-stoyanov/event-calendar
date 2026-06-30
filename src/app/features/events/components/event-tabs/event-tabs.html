@@ -1,0 +1,10 @@
+<div class="tabs-bar">
+  <div class="tabs">
+    <button (click)="activeTab.set('free')" [class.active]="activeTab() === 'free'">Free</button>
+    <button (click)="activeTab.set('paid')" [class.active]="activeTab() === 'paid'">Paid</button>
+  </div>
+  <button class="btn-add-event" (click)="onAddEvent()">+ Add Event</button>
+</div>
+<app-loading-indicator></app-loading-indicator>
+<app-message></app-message>
+<app-event-list (eventDeleted)="onEventDeleted($event)" (eventsUpdated)="onEventsUpdated($event)" [events] = "(activeTab() === 'free') ? freeEvents() : paidEvents()"/>

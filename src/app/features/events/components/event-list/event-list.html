@@ -1,0 +1,17 @@
+<div class="event-list">
+  @for (event of events(); track event.id) {
+    <div class="event-card">
+      <app-event [event]="event"/>
+      <div class="event-actions">
+        <button class="btn-view" (click)="onView(event)">View</button>
+        <button class="btn-edit" (click)="onEdit(event)">Edit</button>
+        <button class="btn-delete" (click)="onDelete(event.id)">Delete</button>
+      </div>
+    </div>
+  } @empty {
+    <div class="empty-state">
+      <span class="empty-state__icon">📭</span>
+      <p class="empty-state__text">No events found.</p>
+    </div>
+  }
+</div>

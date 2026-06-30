@@ -1,0 +1,19 @@
+<article class="login">
+    <h2 class="page-title">Login</h2>
+    <form class="form auth-form" method="post" action="" [formGroup]="form">
+        <label class="label-item auth-username">Username:</label>
+        <input class="input-item auth-input" id="login-username" type="text" formControlName="username" name="username">
+        <label class="label-item auth-password">Password:</label>
+        <input class="input-item auth-input" id="login-password" type="password" name="password" formControlName="password" >
+        <i class="password-icon">&#128065;</i>
+        <label class="label-item auth-role">Role:</label>
+        <select class="input-item auth-dropdown" id="role-select">
+            <option value="User" seleted>User</option>
+            <option value="Admin">Admin</option>
+        </select>
+        <button class="btn auth-btn" (click)="onLogin()" type="submit">Login</button>
+    </form>
+    <p class="info-txt">
+        Please login with your credentials or <a href="/auth/register"> Register</a> at specified link.
+    </p>
+</article>

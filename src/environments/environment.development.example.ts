@@ -6,6 +6,7 @@ export const environment = {
     projectId:         'your-project',
     storageBucket:     'your-project.firebasestorage.app',
     messagingSenderId: '000000000000',
+    baseUrl:    'https://firestore.googleapis.com/v1/projects/<your-project>/databases/(default)/documents',
     appId:             '1:000000000000:web:abc123def456',
   }
 };

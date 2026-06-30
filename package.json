@@ -8,16 +8,18 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "db:populate": "node --env-file=.env src/app/db/populate.mjs",
-    "db:clean": "node --env-file=.env src/app/db/clean.mjs"
+    "db:populate": "node src/app/db/populate.mjs",
+    "db:clean": "node src/app/db/clean.mjs"
   },
   "private": true,
   "packageManager": "yarn@1.22.22",
   "dependencies": {
+    "@angular/cdk": "^22.0.2",
     "@angular/common": "^22.0.0",
     "@angular/compiler": "^22.0.0",
     "@angular/core": "^22.0.0",
     "@angular/forms": "^22.0.0",
+    "@angular/material": "^22.0.2",
     "@angular/platform-browser": "^22.0.0",
     "@angular/router": "^22.0.0",
     "@firebase/firestore": "^4.16.0",

@@ -1,0 +1,14 @@
+.spinner-container {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(26, 26, 46, 0.75);
+  backdrop-filter: blur(2px);
+}
+
+.spinner-container ::ng-deep circle {
+  stroke: var(--primary);
+}

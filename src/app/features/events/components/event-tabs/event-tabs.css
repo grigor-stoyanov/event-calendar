@@ -1,0 +1,60 @@
+:host {
+  display: block;
+  background: var(--background-secondary);
+}
+
+.tabs-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--size-ml) var(--size-xl);
+  background: var(--background);
+  border-bottom: 2px solid var(--surface-08);
+}
+
+.tabs {
+  display: flex;
+  gap: var(--size-s);
+}
+
+.tabs button {
+  padding: var(--size-s) var(--size-xl);
+  border: 2px solid var(--primary);
+  border-radius: 20px;
+  background: transparent;
+  color: var(--surface);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+.tabs button:hover {
+  opacity: 1;
+}
+
+.tabs button.active {
+  background: var(--primary);
+  opacity: 1;
+}
+
+.btn-add-event {
+  padding: var(--size-s) var(--size-ml);
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--surface);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.btn-add-event:hover {
+  opacity: 0.85;
+}
+
+.btn-add-event:active {
+  transform: scale(0.97);
+}

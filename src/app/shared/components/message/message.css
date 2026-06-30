@@ -1,0 +1,53 @@
+.messages-container {
+  position: fixed;
+  bottom: var(--size-xl);
+  right: var(--size-xl);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: var(--size-m);
+  padding: var(--size-m) var(--size-ml);
+  border-radius: 8px;
+  min-width: 280px;
+  max-width: 420px;
+  box-shadow: 0 4px 20px var(--shadow);
+  animation: toast-in 0.3s ease;
+  color: var(--surface);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.messages-container.error   { background: var(--danger); }
+.messages-container.warning { background: #D97706; }
+.messages-container.info    { background: var(--accent); }
+
+.message {
+  flex: 1;
+}
+
+.close {
+  background: none;
+  border: none;
+  color: var(--surface);
+  font-size: 1rem;
+  cursor: pointer;
+  opacity: 0.7;
+  padding: 0;
+  line-height: 1;
+  transition: opacity 0.2s ease;
+}
+
+.close:hover {
+  opacity: 1;
+}
+
+@keyframes toast-in {
+  from {
+    transform: translateX(120%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,6 @@
+@if(message()){
+<div class="messages-container" [ngClass]="message()?.severity">
+    <div class="message">{{message()?.text}}</div>
+    <button class="close" (click)="onClose()">&#x2715;</button>
+</div>
+}

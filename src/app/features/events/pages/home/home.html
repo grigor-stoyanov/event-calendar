@@ -1,0 +1,25 @@
+<header class="header">
+    <img src="hero.png" class="header__img" alt="website icon">
+    <nav class="header__nav">
+        <ul class="header__nav-list">
+            <li class="header__nav-item"><a class="header__nav-link" routerLinkActive="active" routerLink="calendar"><i>&#128197;</i> <span class="header__nav-label">Calendar</span></a></li>
+            <li class="header__nav-item"><a class="header__nav-link" routerLinkActive="active" routerLink="events"><i>&#128203;</i> <span class="header__nav-label">Event List</span></a></li>
+            <li class="header__nav-item"><a class="header__nav-link" routerLinkActive="active" routerLink="users"><i>&#128101;</i> <span class="header__nav-label">Users</span></a></li>
+        </ul>
+    </nav>
+    @if(this.auth.currentUser()){
+    <div class="header__profile">
+        <a routerLink ="profile">
+        <img class="header__profile-avatar" src="profile.png" alt="Profile" />
+        </a>
+        <span class="header__profile-username">{{this.auth.currentUser()?.displayName}}</span>
+    </div>
+        <button class="header__profile__btn-logout" (click)= "onLogout()">Logout</button>
+    }
+</header>
+<main class="main">
+    <router-outlet></router-outlet>
+</main>
+<footer class="footer">
+    <p class="footer__text">&copy; 2026 Event Calendar. All rights reserved.</p>
+</footer>

@@ -1,0 +1,26 @@
+<article class="event-card">
+  <div class="event-card__image-wrapper">
+    <img class="event-card__image" [src]="event().teaserImg" [alt]="event().title" />
+    <span class="event-card__category">{{ event().category }}</span>
+  </div>
+
+  <div class="event-card__body">
+    <h2 class="event-card__title">{{ event().title }}</h2>
+
+    <div class="event-card__meta">
+      <span class="event-card__date">
+        📅 {{ event().startDate | date: 'mediumDate' }}
+      </span>
+      <span class="event-card__price">
+        {{ event().price != null ? ('$' + event().price) : 'Free' }}
+      </span>
+    </div>
+
+    <p class="event-card__description">{{ event().longDescription }}</p>
+
+    <div class="event-card__stats">
+      <span>👀 {{ event().interested ?? 0 }} interested</span>
+      <span>✅ {{ event().going ?? 0 }} going</span>
+    </div>
+  </div>
+</article>
